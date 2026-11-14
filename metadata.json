@@ -1,0 +1,6 @@
+{
+  "name": "AetherAR — WebAR Oyun Altyapısı",
+  "description": "Tarayıcı tabanlı modüler Artırılmış Gerçeklik (AR) oyun motoru, Google Street View ve GPS yürüyüş destekli 3D dalga savunma oyunu.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
